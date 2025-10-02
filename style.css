@@ -1,0 +1,151 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #1e1e2e; /* Gelap dengan nuansa biru keunguan */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #8ab4f8; /* Biru lembut */
+}
+
+.todo-container {
+    width: 100%;
+    max-width: 500px;
+    background: #2a2a3b; /* Gelap lebih terang */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* FORM */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#todo-input, #todo-date {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #3a3a52;
+    color: white;
+}
+
+#todo-input::placeholder {
+    color: #c2c2c2;
+}
+
+#add-btn {
+    padding: 10px 15px;
+    background: #6c63ff; /* Ungu cerah */
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#add-btn:hover {
+    background: #574bdb;
+}
+
+/* FILTER */
+.filter-container {
+    margin-bottom: 15px;
+}
+
+#filter-todo {
+    width: 100%;
+    padding: 10px;
+    background: #3a3a52;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+/* LIST */
+#todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    background: #3d3d57;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.todo-item.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.todo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.todo-text span:first-child {
+    font-size: 16px;
+}
+
+.todo-text span:last-child {
+    font-size: 13px;
+    color: #c2c2c2;
+}
+
+/* BUTTONS */
+.todo-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.delete-btn, .complete-btn {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.delete-btn {
+    background: #ff4b4b;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #d93a3a;
+}
+
+.complete-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.complete-btn:hover {
+    background: #3e8e41;
+}

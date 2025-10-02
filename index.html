@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>To-Do List</h1>
+    </header>
+
+    <section class="todo-container">
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Tambahkan kegiatan..." autocomplete="off">
+            <input type="date" id="todo-date">
+            <button type="submit" id="add-btn">Tambah</button>
+        </form>
+
+        <div class="filter-container">
+            <select id="filter-todo">
+                <option value="all">Semua</option>
+                <option value="completed">Selesai</option>
+                <option value="uncompleted">Belum Selesai</option>
+            </select>
+        </div>
+
+        <ul id="todo-list">
+            <!-- To-Do Item akan muncul di sini -->
+        </ul>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
